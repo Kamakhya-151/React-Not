@@ -1,0 +1,902 @@
+[
+    {
+        "User": "User59",
+        "clientIP": "125.33.150.251",
+        "DataLIF": "254.109.221.223",
+        "File": "File64.txt",
+        "dbbladeLatency": 1659,
+        "nbladeLatency": 36,
+        "Spinhitlatency": 50
+    },
+    {
+        "User": "User87",
+        "clientIP": "48.112.216.176",
+        "DataLIF": "67.209.102.46",
+        "File": "File49.txt",
+        "dbbladeLatency": 377,
+        "nbladeLatency": 81,
+        "Spinhitlatency": 44
+    },
+    {
+        "User": "User89",
+        "clientIP": "60.41.210.17",
+        "DataLIF": "17.104.213.176",
+        "File": "File48.txt",
+        "dbbladeLatency": 919,
+        "nbladeLatency": 95,
+        "Spinhitlatency": 47
+    },
+    {
+        "User": "User77",
+        "clientIP": "45.76.206.136",
+        "DataLIF": "176.221.170.170",
+        "File": "File19.txt",
+        "dbbladeLatency": 2311,
+        "nbladeLatency": 92,
+        "Spinhitlatency": 16
+    },
+    {
+        "User": "User6",
+        "clientIP": "25.205.240.35",
+        "DataLIF": "165.9.0.8",
+        "File": "File55.txt",
+        "dbbladeLatency": 1952,
+        "nbladeLatency": 47,
+        "Spinhitlatency": 41
+    },
+    {
+        "User": "User23",
+        "clientIP": "67.42.222.4",
+        "DataLIF": "10.200.40.119",
+        "File": "File59.txt",
+        "dbbladeLatency": 517,
+        "nbladeLatency": 90,
+        "Spinhitlatency": 24
+    },
+    {
+        "User": "User46",
+        "clientIP": "31.158.32.208",
+        "DataLIF": "250.88.145.185",
+        "File": "File52.txt",
+        "dbbladeLatency": 995,
+        "nbladeLatency": 23,
+        "Spinhitlatency": 14
+    },
+    {
+        "User": "User75",
+        "clientIP": "20.98.249.241",
+        "DataLIF": "194.113.7.15",
+        "File": "File12.txt",
+        "dbbladeLatency": 58,
+        "nbladeLatency": 10,
+        "Spinhitlatency": 15
+    },
+    {
+        "User": "User63",
+        "clientIP": "52.202.108.154",
+        "DataLIF": "53.152.19.209",
+        "File": "File49.txt",
+        "dbbladeLatency": 2823,
+        "nbladeLatency": 20,
+        "Spinhitlatency": 26
+    },
+    {
+        "User": "User25",
+        "clientIP": "90.123.103.253",
+        "DataLIF": "213.39.156.51",
+        "File": "File94.txt",
+        "dbbladeLatency": 1129,
+        "nbladeLatency": 88,
+        "Spinhitlatency": 36
+    },
+    {
+        "User": "User45",
+        "clientIP": "63.57.190.61",
+        "DataLIF": "71.130.144.25",
+        "File": "File70.txt",
+        "dbbladeLatency": 831,
+        "nbladeLatency": 79,
+        "Spinhitlatency": 38
+    },
+    {
+        "User": "User37",
+        "clientIP": "133.236.140.220",
+        "DataLIF": "52.12.153.29",
+        "File": "File57.txt",
+        "dbbladeLatency": 899,
+        "nbladeLatency": 94,
+        "Spinhitlatency": 47
+    },
+    {
+        "User": "User81",
+        "clientIP": "207.55.140.228",
+        "DataLIF": "18.37.161.191",
+        "File": "File21.txt",
+        "dbbladeLatency": 2567,
+        "nbladeLatency": 42,
+        "Spinhitlatency": 40
+    },
+    {
+        "User": "User2",
+        "clientIP": "124.251.211.183",
+        "DataLIF": "31.239.58.0",
+        "File": "File64.txt",
+        "dbbladeLatency": 632,
+        "nbladeLatency": 11,
+        "Spinhitlatency": 15
+    },
+    {
+        "User": "User10",
+        "clientIP": "226.7.251.255",
+        "DataLIF": "196.128.158.44",
+        "File": "File26.txt",
+        "dbbladeLatency": 92,
+        "nbladeLatency": 43,
+        "Spinhitlatency": 26
+    },
+    {
+        "User": "User25",
+        "clientIP": "201.28.158.190",
+        "DataLIF": "54.55.55.168",
+        "File": "File69.txt",
+        "dbbladeLatency": 1355,
+        "nbladeLatency": 89,
+        "Spinhitlatency": 50
+    },
+    {
+        "User": "User64",
+        "clientIP": "187.1.27.64",
+        "DataLIF": "62.211.182.243",
+        "File": "File30.txt",
+        "dbbladeLatency": 305,
+        "nbladeLatency": 75,
+        "Spinhitlatency": 23
+    },
+    {
+        "User": "User57",
+        "clientIP": "97.88.234.225",
+        "DataLIF": "239.82.142.168",
+        "File": "File98.txt",
+        "dbbladeLatency": 1515,
+        "nbladeLatency": 46,
+        "Spinhitlatency": 22
+    },
+    {
+        "User": "User3",
+        "clientIP": "244.141.18.157",
+        "DataLIF": "36.114.255.58",
+        "File": "File56.txt",
+        "dbbladeLatency": 1835,
+        "nbladeLatency": 78,
+        "Spinhitlatency": 16
+    },
+    {
+        "User": "User75",
+        "clientIP": "220.134.63.163",
+        "DataLIF": "142.69.75.26",
+        "File": "File61.txt",
+        "dbbladeLatency": 881,
+        "nbladeLatency": 27,
+        "Spinhitlatency": 42
+    },
+    {
+        "User": "User73",
+        "clientIP": "9.195.71.182",
+        "DataLIF": "239.52.238.246",
+        "File": "File92.txt",
+        "dbbladeLatency": 1367,
+        "nbladeLatency": 19,
+        "Spinhitlatency": 12
+    },
+    {
+        "User": "User14",
+        "clientIP": "18.182.37.211",
+        "DataLIF": "98.44.94.77",
+        "File": "File53.txt",
+        "dbbladeLatency": 1817,
+        "nbladeLatency": 75,
+        "Spinhitlatency": 30
+    },
+    {
+        "User": "User9",
+        "clientIP": "170.29.200.142",
+        "DataLIF": "72.250.132.218",
+        "File": "File60.txt",
+        "dbbladeLatency": 1726,
+        "nbladeLatency": 52,
+        "Spinhitlatency": 48
+    },
+    {
+        "User": "User70",
+        "clientIP": "192.134.0.116",
+        "DataLIF": "249.140.5.88",
+        "File": "File32.txt",
+        "dbbladeLatency": 402,
+        "nbladeLatency": 57,
+        "Spinhitlatency": 39
+    },
+    {
+        "User": "User44",
+        "clientIP": "138.240.220.8",
+        "DataLIF": "121.177.45.124",
+        "File": "File83.txt",
+        "dbbladeLatency": 1754,
+        "nbladeLatency": 64,
+        "Spinhitlatency": 44
+    },
+    {
+        "User": "User90",
+        "clientIP": "162.234.74.125",
+        "DataLIF": "32.115.206.52",
+        "File": "File45.txt",
+        "dbbladeLatency": 2886,
+        "nbladeLatency": 62,
+        "Spinhitlatency": 45
+    },
+    {
+        "User": "User86",
+        "clientIP": "220.228.169.172",
+        "DataLIF": "97.18.237.136",
+        "File": "File49.txt",
+        "dbbladeLatency": 1959,
+        "nbladeLatency": 50,
+        "Spinhitlatency": 37
+    },
+    {
+        "User": "User74",
+        "clientIP": "97.2.190.179",
+        "DataLIF": "66.224.80.131",
+        "File": "File36.txt",
+        "dbbladeLatency": 103,
+        "nbladeLatency": 75,
+        "Spinhitlatency": 46
+    },
+    {
+        "User": "User39",
+        "clientIP": "251.66.239.200",
+        "DataLIF": "61.132.118.239",
+        "File": "File98.txt",
+        "dbbladeLatency": 1252,
+        "nbladeLatency": 47,
+        "Spinhitlatency": 39
+    },
+    {
+        "User": "User66",
+        "clientIP": "239.198.8.172",
+        "DataLIF": "77.150.164.182",
+        "File": "File78.txt",
+        "dbbladeLatency": 1597,
+        "nbladeLatency": 88,
+        "Spinhitlatency": 18
+    },
+    {
+        "User": "User50",
+        "clientIP": "7.34.194.110",
+        "DataLIF": "21.76.140.223",
+        "File": "File18.txt",
+        "dbbladeLatency": 2661,
+        "nbladeLatency": 77,
+        "Spinhitlatency": 47
+    },
+    {
+        "User": "User66",
+        "clientIP": "82.136.83.200",
+        "DataLIF": "156.151.64.37",
+        "File": "File16.txt",
+        "dbbladeLatency": 487,
+        "nbladeLatency": 42,
+        "Spinhitlatency": 26
+    },
+    {
+        "User": "User95",
+        "clientIP": "167.120.113.35",
+        "DataLIF": "222.77.168.14",
+        "File": "File45.txt",
+        "dbbladeLatency": 1171,
+        "nbladeLatency": 31,
+        "Spinhitlatency": 49
+    },
+    {
+        "User": "User12",
+        "clientIP": "63.93.88.16",
+        "DataLIF": "197.77.167.161",
+        "File": "File7.txt",
+        "dbbladeLatency": 745,
+        "nbladeLatency": 99,
+        "Spinhitlatency": 44
+    },
+    {
+        "User": "User67",
+        "clientIP": "241.252.118.16",
+        "DataLIF": "93.110.98.8",
+        "File": "File19.txt",
+        "dbbladeLatency": 349,
+        "nbladeLatency": 32,
+        "Spinhitlatency": 11
+    },
+    {
+        "User": "User59",
+        "clientIP": "30.87.78.118",
+        "DataLIF": "145.243.168.102",
+        "File": "File7.txt",
+        "dbbladeLatency": 2519,
+        "nbladeLatency": 66,
+        "Spinhitlatency": 11
+    },
+    {
+        "User": "User25",
+        "clientIP": "135.244.42.10",
+        "DataLIF": "205.250.11.206",
+        "File": "File31.txt",
+        "dbbladeLatency": 2438,
+        "nbladeLatency": 17,
+        "Spinhitlatency": 36
+    },
+    {
+        "User": "User83",
+        "clientIP": "29.240.121.130",
+        "DataLIF": "131.13.110.57",
+        "File": "File67.txt",
+        "dbbladeLatency": 210,
+        "nbladeLatency": 48,
+        "Spinhitlatency": 18
+    },
+    {
+        "User": "User30",
+        "clientIP": "95.173.5.187",
+        "DataLIF": "158.5.201.113",
+        "File": "File35.txt",
+        "dbbladeLatency": 805,
+        "nbladeLatency": 45,
+        "Spinhitlatency": 17
+    },
+    {
+        "User": "User46",
+        "clientIP": "199.37.186.52",
+        "DataLIF": "119.157.181.110",
+        "File": "File24.txt",
+        "dbbladeLatency": 227,
+        "nbladeLatency": 58,
+        "Spinhitlatency": 41
+    },
+    {
+        "User": "User42",
+        "clientIP": "194.156.28.242",
+        "DataLIF": "136.204.163.149",
+        "File": "File84.txt",
+        "dbbladeLatency": 2898,
+        "nbladeLatency": 88,
+        "Spinhitlatency": 41
+    },
+    {
+        "User": "User81",
+        "clientIP": "151.184.61.31",
+        "DataLIF": "216.101.148.30",
+        "File": "File83.txt",
+        "dbbladeLatency": 1363,
+        "nbladeLatency": 79,
+        "Spinhitlatency": 49
+    },
+    {
+        "User": "User26",
+        "clientIP": "175.101.101.99",
+        "DataLIF": "35.130.96.124",
+        "File": "File65.txt",
+        "dbbladeLatency": 1646,
+        "nbladeLatency": 79,
+        "Spinhitlatency": 15
+    },
+    {
+        "User": "User46",
+        "clientIP": "186.55.152.3",
+        "DataLIF": "121.149.205.33",
+        "File": "File15.txt",
+        "dbbladeLatency": 1748,
+        "nbladeLatency": 71,
+        "Spinhitlatency": 25
+    },
+    {
+        "User": "User4",
+        "clientIP": "177.104.173.218",
+        "DataLIF": "111.200.84.174",
+        "File": "File57.txt",
+        "dbbladeLatency": 1401,
+        "nbladeLatency": 16,
+        "Spinhitlatency": 40
+    },
+    {
+        "User": "User82",
+        "clientIP": "134.248.30.194",
+        "DataLIF": "254.90.67.191",
+        "File": "File41.txt",
+        "dbbladeLatency": 2012,
+        "nbladeLatency": 86,
+        "Spinhitlatency": 33
+    },
+    {
+        "User": "User76",
+        "clientIP": "198.234.103.254",
+        "DataLIF": "155.70.38.25",
+        "File": "File95.txt",
+        "dbbladeLatency": 1173,
+        "nbladeLatency": 92,
+        "Spinhitlatency": 34
+    },
+    {
+        "User": "User97",
+        "clientIP": "236.141.133.225",
+        "DataLIF": "127.163.219.125",
+        "File": "File84.txt",
+        "dbbladeLatency": 527,
+        "nbladeLatency": 95,
+        "Spinhitlatency": 13
+    },
+    {
+        "User": "User87",
+        "clientIP": "157.52.227.236",
+        "DataLIF": "9.141.209.239",
+        "File": "File52.txt",
+        "dbbladeLatency": 214,
+        "nbladeLatency": 41,
+        "Spinhitlatency": 43
+    },
+    {
+        "User": "User14",
+        "clientIP": "179.217.181.68",
+        "DataLIF": "221.62.123.249",
+        "File": "File64.txt",
+        "dbbladeLatency": 2316,
+        "nbladeLatency": 27,
+        "Spinhitlatency": 40
+    },
+    {
+        "User": "User10",
+        "clientIP": "232.147.89.237",
+        "DataLIF": "50.228.249.71",
+        "File": "File26.txt",
+        "dbbladeLatency": 432,
+        "nbladeLatency": 46,
+        "Spinhitlatency": 12
+    },
+    {
+        "User": "User32",
+        "clientIP": "139.236.58.72",
+        "DataLIF": "126.253.235.196",
+        "File": "File51.txt",
+        "dbbladeLatency": 1082,
+        "nbladeLatency": 68,
+        "Spinhitlatency": 37
+    },
+    {
+        "User": "User54",
+        "clientIP": "7.4.89.56",
+        "DataLIF": "92.120.241.203",
+        "File": "File60.txt",
+        "dbbladeLatency": 2258,
+        "nbladeLatency": 26,
+        "Spinhitlatency": 39
+    },
+    {
+        "User": "User82",
+        "clientIP": "226.230.23.67",
+        "DataLIF": "171.218.129.114",
+        "File": "File23.txt",
+        "dbbladeLatency": 1242,
+        "nbladeLatency": 36,
+        "Spinhitlatency": 49
+    },
+    {
+        "User": "User92",
+        "clientIP": "37.74.66.245",
+        "DataLIF": "53.113.215.52",
+        "File": "File41.txt",
+        "dbbladeLatency": 2486,
+        "nbladeLatency": 17,
+        "Spinhitlatency": 49
+    },
+    {
+        "User": "User86",
+        "clientIP": "218.65.177.107",
+        "DataLIF": "96.69.130.48",
+        "File": "File35.txt",
+        "dbbladeLatency": 1400,
+        "nbladeLatency": 28,
+        "Spinhitlatency": 19
+    },
+    {
+        "User": "User95",
+        "clientIP": "125.90.125.28",
+        "DataLIF": "64.46.159.242",
+        "File": "File71.txt",
+        "dbbladeLatency": 2360,
+        "nbladeLatency": 94,
+        "Spinhitlatency": 31
+    },
+    {
+        "User": "User47",
+        "clientIP": "180.235.214.57",
+        "DataLIF": "74.37.118.116",
+        "File": "File4.txt",
+        "dbbladeLatency": 1675,
+        "nbladeLatency": 60,
+        "Spinhitlatency": 10
+    },
+    {
+        "User": "User60",
+        "clientIP": "149.124.4.48",
+        "DataLIF": "182.33.231.235",
+        "File": "File58.txt",
+        "dbbladeLatency": 1490,
+        "nbladeLatency": 75,
+        "Spinhitlatency": 46
+    },
+    {
+        "User": "User47",
+        "clientIP": "152.252.85.59",
+        "DataLIF": "16.208.178.41",
+        "File": "File85.txt",
+        "dbbladeLatency": 2208,
+        "nbladeLatency": 85,
+        "Spinhitlatency": 37
+    },
+    {
+        "User": "User77",
+        "clientIP": "239.117.162.10",
+        "DataLIF": "221.122.212.45",
+        "File": "File9.txt",
+        "dbbladeLatency": 2737,
+        "nbladeLatency": 96,
+        "Spinhitlatency": 49
+    },
+    {
+        "User": "User37",
+        "clientIP": "188.1.72.186",
+        "DataLIF": "211.193.107.5",
+        "File": "File48.txt",
+        "dbbladeLatency": 2857,
+        "nbladeLatency": 51,
+        "Spinhitlatency": 34
+    },
+    {
+        "User": "User74",
+        "clientIP": "105.242.198.175",
+        "DataLIF": "138.57.39.197",
+        "File": "File46.txt",
+        "dbbladeLatency": 2800,
+        "nbladeLatency": 88,
+        "Spinhitlatency": 13
+    },
+    {
+        "User": "User17",
+        "clientIP": "214.5.236.84",
+        "DataLIF": "14.9.201.208",
+        "File": "File44.txt",
+        "dbbladeLatency": 845,
+        "nbladeLatency": 37,
+        "Spinhitlatency": 28
+    },
+    {
+        "User": "User100",
+        "clientIP": "52.45.141.179",
+        "DataLIF": "229.44.28.76",
+        "File": "File19.txt",
+        "dbbladeLatency": 876,
+        "nbladeLatency": 18,
+        "Spinhitlatency": 24
+    },
+    {
+        "User": "User85",
+        "clientIP": "158.75.222.121",
+        "DataLIF": "144.156.174.226",
+        "File": "File6.txt",
+        "dbbladeLatency": 2670,
+        "nbladeLatency": 81,
+        "Spinhitlatency": 40
+    },
+    {
+        "User": "User85",
+        "clientIP": "53.48.65.100",
+        "DataLIF": "213.197.41.249",
+        "File": "File46.txt",
+        "dbbladeLatency": 1907,
+        "nbladeLatency": 81,
+        "Spinhitlatency": 13
+    },
+    {
+        "User": "User46",
+        "clientIP": "45.31.192.114",
+        "DataLIF": "239.10.248.7",
+        "File": "File49.txt",
+        "dbbladeLatency": 1735,
+        "nbladeLatency": 13,
+        "Spinhitlatency": 45
+    },
+    {
+        "User": "User78",
+        "clientIP": "34.192.75.43",
+        "DataLIF": "131.218.54.170",
+        "File": "File48.txt",
+        "dbbladeLatency": 1008,
+        "nbladeLatency": 18,
+        "Spinhitlatency": 29
+    },
+    {
+        "User": "User30",
+        "clientIP": "215.209.124.23",
+        "DataLIF": "50.200.138.11",
+        "File": "File21.txt",
+        "dbbladeLatency": 2204,
+        "nbladeLatency": 65,
+        "Spinhitlatency": 14
+    },
+    {
+        "User": "User17",
+        "clientIP": "217.40.62.56",
+        "DataLIF": "129.255.200.112",
+        "File": "File25.txt",
+        "dbbladeLatency": 957,
+        "nbladeLatency": 94,
+        "Spinhitlatency": 28
+    },
+    {
+        "User": "User13",
+        "clientIP": "163.190.242.84",
+        "DataLIF": "198.11.15.132",
+        "File": "File2.txt",
+        "dbbladeLatency": 1632,
+        "nbladeLatency": 87,
+        "Spinhitlatency": 38
+    },
+    {
+        "User": "User44",
+        "clientIP": "32.111.253.153",
+        "DataLIF": "255.225.247.215",
+        "File": "File16.txt",
+        "dbbladeLatency": 510,
+        "nbladeLatency": 19,
+        "Spinhitlatency": 18
+    },
+    {
+        "User": "User73",
+        "clientIP": "236.197.178.243",
+        "DataLIF": "229.138.161.192",
+        "File": "File77.txt",
+        "dbbladeLatency": 839,
+        "nbladeLatency": 73,
+        "Spinhitlatency": 17
+    },
+    {
+        "User": "User81",
+        "clientIP": "45.231.194.57",
+        "DataLIF": "165.48.253.201",
+        "File": "File58.txt",
+        "dbbladeLatency": 712,
+        "nbladeLatency": 90,
+        "Spinhitlatency": 11
+    },
+    {
+        "User": "User58",
+        "clientIP": "107.211.171.11",
+        "DataLIF": "188.225.166.240",
+        "File": "File44.txt",
+        "dbbladeLatency": 1226,
+        "nbladeLatency": 85,
+        "Spinhitlatency": 11
+    },
+    {
+        "User": "User47",
+        "clientIP": "248.11.88.213",
+        "DataLIF": "48.57.99.113",
+        "File": "File75.txt",
+        "dbbladeLatency": 2912,
+        "nbladeLatency": 51,
+        "Spinhitlatency": 45
+    },
+    {
+        "User": "User73",
+        "clientIP": "197.124.34.175",
+        "DataLIF": "2.198.183.189",
+        "File": "File8.txt",
+        "dbbladeLatency": 2504,
+        "nbladeLatency": 72,
+        "Spinhitlatency": 41
+    },
+    {
+        "User": "User40",
+        "clientIP": "120.81.133.38",
+        "DataLIF": "105.94.252.137",
+        "File": "File19.txt",
+        "dbbladeLatency": 2249,
+        "nbladeLatency": 69,
+        "Spinhitlatency": 23
+    },
+    {
+        "User": "User5",
+        "clientIP": "196.74.66.231",
+        "DataLIF": "126.153.181.17",
+        "File": "File2.txt",
+        "dbbladeLatency": 1907,
+        "nbladeLatency": 91,
+        "Spinhitlatency": 41
+    },
+    {
+        "User": "User100",
+        "clientIP": "242.225.227.100",
+        "DataLIF": "174.97.27.5",
+        "File": "File43.txt",
+        "dbbladeLatency": 2174,
+        "nbladeLatency": 18,
+        "Spinhitlatency": 17
+    },
+    {
+        "User": "User98",
+        "clientIP": "146.247.96.65",
+        "DataLIF": "46.164.146.17",
+        "File": "File23.txt",
+        "dbbladeLatency": 2617,
+        "nbladeLatency": 43,
+        "Spinhitlatency": 50
+    },
+    {
+        "User": "User48",
+        "clientIP": "156.207.218.194",
+        "DataLIF": "30.45.23.96",
+        "File": "File47.txt",
+        "dbbladeLatency": 486,
+        "nbladeLatency": 66,
+        "Spinhitlatency": 29
+    },
+    {
+        "User": "User33",
+        "clientIP": "158.18.228.19",
+        "DataLIF": "18.114.243.128",
+        "File": "File94.txt",
+        "dbbladeLatency": 2404,
+        "nbladeLatency": 65,
+        "Spinhitlatency": 46
+    },
+    {
+        "User": "User20",
+        "clientIP": "156.121.56.72",
+        "DataLIF": "186.113.229.35",
+        "File": "File11.txt",
+        "dbbladeLatency": 2251,
+        "nbladeLatency": 91,
+        "Spinhitlatency": 43
+    },
+    {
+        "User": "User4",
+        "clientIP": "35.174.26.117",
+        "DataLIF": "202.82.42.185",
+        "File": "File39.txt",
+        "dbbladeLatency": 2684,
+        "nbladeLatency": 54,
+        "Spinhitlatency": 18
+    },
+    {
+        "User": "User17",
+        "clientIP": "201.189.137.77",
+        "DataLIF": "145.27.159.55",
+        "File": "File90.txt",
+        "dbbladeLatency": 627,
+        "nbladeLatency": 67,
+        "Spinhitlatency": 22
+    },
+    {
+        "User": "User64",
+        "clientIP": "248.255.17.96",
+        "DataLIF": "43.86.21.37",
+        "File": "File82.txt",
+        "dbbladeLatency": 157,
+        "nbladeLatency": 76,
+        "Spinhitlatency": 30
+    },
+    {
+        "User": "User31",
+        "clientIP": "40.226.80.239",
+        "DataLIF": "220.141.71.153",
+        "File": "File99.txt",
+        "dbbladeLatency": 1299,
+        "nbladeLatency": 16,
+        "Spinhitlatency": 10
+    },
+    {
+        "User": "User54",
+        "clientIP": "140.74.185.89",
+        "DataLIF": "242.124.52.38",
+        "File": "File97.txt",
+        "dbbladeLatency": 1683,
+        "nbladeLatency": 37,
+        "Spinhitlatency": 49
+    },
+    {
+        "User": "User41",
+        "clientIP": "184.243.20.152",
+        "DataLIF": "148.153.138.45",
+        "File": "File80.txt",
+        "dbbladeLatency": 447,
+        "nbladeLatency": 77,
+        "Spinhitlatency": 50
+    },
+    {
+        "User": "User37",
+        "clientIP": "235.149.234.75",
+        "DataLIF": "212.231.245.61",
+        "File": "File63.txt",
+        "dbbladeLatency": 1142,
+        "nbladeLatency": 76,
+        "Spinhitlatency": 23
+    },
+    {
+        "User": "User59",
+        "clientIP": "44.214.241.185",
+        "DataLIF": "152.85.235.40",
+        "File": "File80.txt",
+        "dbbladeLatency": 1753,
+        "nbladeLatency": 41,
+        "Spinhitlatency": 37
+    },
+    {
+        "User": "User13",
+        "clientIP": "20.223.254.94",
+        "DataLIF": "14.199.35.8",
+        "File": "File68.txt",
+        "dbbladeLatency": 1468,
+        "nbladeLatency": 85,
+        "Spinhitlatency": 43
+    },
+    {
+        "User": "User95",
+        "clientIP": "84.31.240.71",
+        "DataLIF": "172.55.109.168",
+        "File": "File71.txt",
+        "dbbladeLatency": 1793,
+        "nbladeLatency": 21,
+        "Spinhitlatency": 45
+    },
+    {
+        "User": "User15",
+        "clientIP": "110.27.60.231",
+        "DataLIF": "184.150.10.46",
+        "File": "File4.txt",
+        "dbbladeLatency": 2932,
+        "nbladeLatency": 53,
+        "Spinhitlatency": 47
+    },
+    {
+        "User": "User57",
+        "clientIP": "215.60.104.117",
+        "DataLIF": "164.50.20.166",
+        "File": "File4.txt",
+        "dbbladeLatency": 2741,
+        "nbladeLatency": 82,
+        "Spinhitlatency": 47
+    },
+    {
+        "User": "User28",
+        "clientIP": "125.219.86.124",
+        "DataLIF": "92.41.237.206",
+        "File": "File82.txt",
+        "dbbladeLatency": 884,
+        "nbladeLatency": 68,
+        "Spinhitlatency": 15
+    },
+    {
+        "User": "User45",
+        "clientIP": "188.201.136.200",
+        "DataLIF": "47.134.19.194",
+        "File": "File66.txt",
+        "dbbladeLatency": 1468,
+        "nbladeLatency": 29,
+        "Spinhitlatency": 33
+    },
+    {
+        "User": "User34",
+        "clientIP": "85.2.146.17",
+        "DataLIF": "10.207.59.158",
+        "File": "File17.txt",
+        "dbbladeLatency": 1762,
+        "nbladeLatency": 91,
+        "Spinhitlatency": 41
+    }
+]
